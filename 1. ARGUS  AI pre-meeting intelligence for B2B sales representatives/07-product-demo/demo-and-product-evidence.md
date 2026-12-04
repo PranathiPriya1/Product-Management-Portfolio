@@ -15,8 +15,6 @@
 - **MVP demo:** https://youtu.be/DzI5YwuPApA
 - **Figma:** https://www.figma.com/design/pAKq50ZaYiBnS7oHXhJho9/ARGUSNOVA--UX-UI---Phase-2--Final?node-id=2001-3
 
-These resources may require access permissions. Check sharing settings before using them in a public portfolio.
-
 ## What the demo shows
 1. The problem: a representative has minutes before a client meeting and insufficient preparation.
 2. The three inputs: company, person and meeting context.
