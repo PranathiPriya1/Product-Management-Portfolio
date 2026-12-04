@@ -1,11 +1,10 @@
 # Product Demo and Evidence
 
-## Original product wireframes from the capstone (page 44)
+## Original product wireframes from the capstone 
 
 ![Original ARGUS wireframes and UI design panels](../03-product-design/argus-original-wireframes-page44.png)
 
-## Original product workflow from the capstone (page 45)
-
+## Original product workflow from the capstone 
 ![Original ARGUS workflow diagram](../04-ai-and-technical-understanding/argus-original-agentic-workflow-page45.png)
 
 
