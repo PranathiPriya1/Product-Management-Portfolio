@@ -1,6 +1,6 @@
 # User Flows
 
-## Original user flow from the capstone (page 39)
+## Original user flow from the capstone 
 
 ![Original ARGUS user flow from the Phase 2 submission](argus-original-user-flow-page39.png)
 
