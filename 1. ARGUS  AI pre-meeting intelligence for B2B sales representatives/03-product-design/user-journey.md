@@ -1,6 +1,6 @@
 # User Journey — Rhea
 
-## Original journey map from the capstone (page 40)
+## Original journey map from the capstone 
 
 ![Original Rhea user journey map from the Phase 2 submission](argus-original-user-journey-page40.png)
 
