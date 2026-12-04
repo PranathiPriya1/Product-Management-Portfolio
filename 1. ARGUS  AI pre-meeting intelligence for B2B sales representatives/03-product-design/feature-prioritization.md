@@ -1,6 +1,6 @@
 # Feature Prioritisation
 
-## Original impact-versus-effort matrix from the capstone (page 15)
+## Original impact-versus-effort matrix from the capstone 
 
 ![Original ARGUS feature prioritisation matrix](argus-original-feature-prioritisation-page15.png)
 
