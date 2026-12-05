@@ -28,7 +28,7 @@ A team-based AI product capstone designed to help B2B sales representatives prep
 
 **Product:** https://argusnova.vercel.app/
 
-[Explore Project →](01-argus-ai-sales-intelligence/)
+[Explore Project →](1. ARGUS  AI pre-meeting intelligence for B2B sales representatives)
 
 ### 2. E-Stylus — Assistive Technology for Independent Braille Writing
 
