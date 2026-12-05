@@ -86,5 +86,5 @@ Product discovery, product design, user research, experimentation, roadmapping a
 
 [LinkedIn](https://www.linkedin.com/in/potu-pranathi-priya/) |
 [GitHub Portfolio](https://github.com/PranathiPriya1/Product-Management-Portfolio) |
-[Email](potupranathi@gmail.com)
+[Email](mailto:potupranathi@gmail.com) | potupranathi@gmail.com
 ---
