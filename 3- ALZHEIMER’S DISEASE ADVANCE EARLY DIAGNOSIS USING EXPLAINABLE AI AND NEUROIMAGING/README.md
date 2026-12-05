@@ -127,4 +127,4 @@ This was a team project of four final-year students under a faculty guide. My st
 
 ## Source and accuracy note
 
-Based on the team's thesis, poster, review presentation, conference-format paper and the results notebook output. Where those sources disagree (dataset size, validation size, risk-score definition), this documentation says so rather than choosing silently. Metrics were recomputed from the confusion matrices; small differences from the paper (for example macro F1) come from that recomputation. Charts marked "derived" are built from logged numbers and are not original project figures. Do not publish patient data, credentials or restricted project information.
+Based on the team's thesis, poster, review presentation, conference-format paper and the results notebook output. Where those sources disagree (dataset size, validation size, risk-score definition). Metrics were recomputed from the confusion matrices; small differences from the paper come from that recomputation. 
