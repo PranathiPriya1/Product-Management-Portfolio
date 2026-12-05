@@ -83,4 +83,8 @@ Product discovery, product design, user research, experimentation, roadmapping a
 
 [View My Resume](Pranathi_Potu_Resume.pdf)
 
+
+[LinkedIn](https://www.linkedin.com/in/potu-pranathi-priya/) |
+[GitHub Portfolio](https://github.com/PranathiPriya1/Product-Management-Portfolio) |
+[Email](mailto:potupranathi@gmail.com)
 ---
