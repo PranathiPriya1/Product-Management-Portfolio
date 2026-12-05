@@ -81,6 +81,6 @@ Product discovery, product design, user research, experimentation, roadmapping a
 
 ## Resume
 
-[View My Resume](Pranathi_Potu_Resume)
+[View My Resume](Pranathi_Potu_Resume.pdf)
 
 ---
