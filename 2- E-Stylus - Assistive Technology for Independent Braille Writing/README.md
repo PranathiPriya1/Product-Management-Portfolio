@@ -55,16 +55,6 @@ The presentation proposed a potential price range of **₹1,500–₹2,500** for
 - Understanding the relationship between user input, embedded control and mechanical output
 - Exploring positioning, channels, pricing assumptions and service opportunities
 
-## Prototype visuals
-
-Selected frames from the supplied demonstration video:
-
-![Prototype demonstration frame 1](media/prototype-demo-frame-01.png)
-
-![Prototype demonstration frame 2](media/prototype-demo-frame-02.png)
-
-![Prototype demonstration frame 3](media/prototype-demo-frame-03.png)
-
 ## Project materials
 
 - [Project poster](media/atl-poster.pdf)
