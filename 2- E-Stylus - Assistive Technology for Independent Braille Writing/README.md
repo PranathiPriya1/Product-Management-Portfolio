@@ -74,5 +74,3 @@ The original demonstration video is retained separately by the project owner and
 - `media/` — original poster, presentation and selected prototype stills
 
 ---
-
-*This portfolio documents the project based on the poster, presentation and prototype video supplied. Proposed market and financial figures are identified as assumptions rather than achieved results.*
