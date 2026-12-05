@@ -28,7 +28,6 @@ A team-based AI product capstone designed to help B2B sales representatives prep
 
 **Product:** https://argusnova.vercel.app/
 
-[Explore Project →](1. ARGUS  AI pre-meeting intelligence for B2B sales representatives)
 
 ### 2. E-Stylus — Assistive Technology for Independent Braille Writing
 
@@ -38,7 +37,6 @@ A physical product development project focused on an electronic Braille writing 
 
 **Focus areas:** Product development, project coordination, product design and prototype execution.
 
-[Explore Project →](02-e-stylus/)
 
 ### 3. AI-Powered Alzheimer's Diagnosis System
 
@@ -48,7 +46,6 @@ The research was presented at IEEE ICDCS 2026.
 
 **Focus areas:** AI product understanding, model evaluation, explainability and healthcare technology.
 
-[Explore Project →](03-alzheimers-explainable-ai/)
 
 ## Product Teardowns
 
@@ -60,7 +57,6 @@ Explores friction in repeat grocery shopping and proposes **Editable Saved Lists
 
 **Focus areas:** User journey analysis, feature prioritisation, product metrics and experimentation.
 
-[Explore Teardown →](04-blinkit-product-teardown/)
 
 ### 5. Ownly by Rapido — Reducing Friction in the Food Ordering Journey
 
@@ -68,7 +64,6 @@ Analyses navigation and checkout friction in Ownly's food ordering experience an
 
 **Focus areas:** UX analysis, problem identification, prioritisation, product improvement and A/B testing.
 
-[Explore Teardown →](05-ownly-product-teardown/)
 
 ## Experience
 
@@ -89,5 +84,3 @@ Product discovery, product design, user research, experimentation, roadmapping a
 [View My Resume](06-resume/)
 
 ---
-
-*This portfolio is a collection of academic, team-based and independent projects. Individual contributions, observations, assumptions and proposed solutions are identified within the respective project documentation.*
