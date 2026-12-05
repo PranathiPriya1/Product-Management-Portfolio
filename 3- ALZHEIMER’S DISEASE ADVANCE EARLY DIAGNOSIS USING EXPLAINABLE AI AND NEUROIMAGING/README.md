@@ -1,6 +1,6 @@
 # AI-Powered Alzheimer's Diagnosis System — Explainable Deep Learning on Brain MRI
 
-**Project role:** Team member on a four-member final-year project (model development, explainability and risk scoring, as stated in my résumé; see [individual contribution](07-project-outcome/individual-contribution.md))  
+**Project role:** Team member on a four-member final-year project (model development, explainability and risk scoring, as stated in my résumé)  
 **Project type:** Applied AI / deep learning research prototype (graduation project)  
 **Outcome:** Six CNN backbones compared; ResNet50 selected (**92.92% validation accuracy**); Grad-CAM explanations and a prototype 0–100 risk score added  
 **Institution:** Shri Vishnu Engineering College for Women, Bhimavaram, Department of Electronics and Communication Engineering  
